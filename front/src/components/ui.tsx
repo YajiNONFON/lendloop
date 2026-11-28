@@ -26,7 +26,7 @@ const COL=['bg-emerald-200 text-emerald-950','bg-amber-200 text-amber-950','bg-s
 export const Avatar=({n,size='size-10'}:{n:string;size?:string})=><span aria-hidden className={`grid ${size} shrink-0 place-items-center rounded-full text-sm font-semibold ring-2 ring-white ${COL[n.length%4]}`}>{n[0]?.toUpperCase()}</span>;
 
 export const PageHeader=({title,subtitle,action}:{title:string;subtitle?:string;action?:ReactNode})=>
-<div className="mb-6 flex flex-wrap items-end justify-between gap-4"><div className="min-w-0"><h1 className="text-[28px] font-semibold leading-tight tracking-tight sm:text-[30px]">{title}</h1>{subtitle&&<p className="mt-1 text-[15px] text-slate-600">{subtitle}</p>}</div>{action}</div>;
+<div className="mb-8 flex flex-wrap items-end justify-between gap-4"><div className="min-w-0"><h1 className="text-[28px] font-semibold leading-tight tracking-tight sm:text-[30px]">{title}</h1>{subtitle&&<p className="mt-1 text-[15px] text-slate-600">{subtitle}</p>}</div>{action}</div>;
 
 export const Stat=({icon:Icon,label,value,hint}:{icon:LucideIcon;label:string;value:number;hint?:string})=>
 <Card hover className="!p-5"><div className="flex items-center gap-3"><span className="grid size-11 place-items-center rounded-2xl bg-lime/60 text-emerald-900"><Icon aria-hidden className="size-5"/></span><p className="text-[15px] font-medium text-slate-600">{label}</p></div>
